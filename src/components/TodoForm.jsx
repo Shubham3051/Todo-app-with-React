@@ -15,15 +15,15 @@ function TodoForm() {
 
     }
     return (
-        <form className="flex" onSubmit={add}>
+        <form className="flex items-center gap-2 shadow-sm border border-gray-200 p-2 rounded-lg" onSubmit={add}>
             <input
                 type="text"
                 placeholder="Write Todo..."
                 value={todo}
                 onChange={(e) => setTodo(e.target.value)}
-                className="w-full border border-black/10 rounded-l-lg px-3 outline-none duration-150 bg-white/20 py-1.5"
+                className="flex-1 px-3 py-2 rounded-lg border border-black/10 rounded-l-lg outline-none duration-150 bg-white/20"
             />
-            <button type="submit" className="rounded-r-lg px-3 py-1 bg-green-600 text-white shrink-0">
+            <button type="submit" className="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md frnt-medium cursor-pointer">
                 Add
             </button>
         </form>

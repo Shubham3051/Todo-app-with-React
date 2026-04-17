@@ -37,9 +37,9 @@ function App() {
 
   return (
     <TodoProvider value={{ todos, addTodo, updateTodo, deleteTodo, toggleComplete }}>
-      <div className="bg-[#172842] min-h-screen py-8">
-        <div className="w-full max-w-2xl mx-auto shadow-md rounded-lg px-4 py-3 text-white">
-          <h1 className="text-2xl font-bold text-center mb-8 mt-2">Manage Your Todos</h1>
+      <div className="min-h-screen flex items-center justify-center p-4 bg-[#172842]">
+        <div className=" rounded-2xl shadow-xl w-full max-w-xl p-8 text-cyan-50 transition duration-300 bg-[#273d73]">
+          <h1 className="text-4xl font-bold text-cyan-50 mb-8 text-center">Task Manager</h1>
           <div className="mb-4">
             {/* Todo form goes here */}
             <TodoForm />
